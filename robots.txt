@@ -3,3 +3,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.chronicfriends.org/sitemap.xml
+Sitemap: https://www.chronicfriends.org/sitemap-enfermedades.xml
