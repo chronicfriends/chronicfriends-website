@@ -123,6 +123,8 @@
 }
 </script>
 
+<script src="/lib/react-18.3.1.min.js"></script>
+<script src="/lib/react-dom-18.3.1.min.js"></script>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -161,9 +163,8 @@ device and does not provide medical advice, diagnosis or treatment.</p>
 </noscript>
 <x-dc>
 <helmet>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;family=Noto+Sans+KR:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="preload" href="/lib/pop-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/lib/poppins.css">
   <style>
     html, body { margin: 0; padding: 0; background: #f3f7ee; }
     html { scroll-behavior: smooth; }
@@ -332,25 +333,25 @@ device and does not provide medical advice, diagnosis or treatment.</p>
         <!-- left phone (Flare Radar) -->
         <div style="position: absolute; bottom: 22px; left: 50%; width: 232px; transform: translateX(calc(-50% - 106px)) rotate(-8deg); transform-origin: bottom center; z-index: 1; border-radius: 36px; overflow: hidden; box-shadow: 0 30px 54px -20px rgba(0,0,0,.58), 0 10px 22px -10px rgba(0,0,0,.4);">
           <sc-if value="{{ hero2Localized }}" hint-placeholder-val="{{ false }}">
-            <img src="{{ img.hero2 }}" alt="Flare Radar — your check-ins at a glance" style="width: 100%; display: block;">
+            <img loading="lazy" src="{{ img.hero2 }}" alt="Flare Radar — your check-ins at a glance" style="width: 100%; display: block;">
           </sc-if>
           <sc-if value="{{ hero2Default }}" hint-placeholder-val="{{ true }}">
-            <img src="assets/screens/hero-phone-2.png" alt="Flare Radar — your check-ins at a glance" style="width: 100%; display: block;">
+            <img loading="lazy" src="assets/screens/hero-phone-2.png" alt="Flare Radar — your check-ins at a glance" style="width: 100%; display: block;">
           </sc-if>
         </div>
 
         <!-- right phone (Health report) -->
         <div style="position: absolute; bottom: 22px; left: 50%; width: 232px; transform: translateX(calc(-50% + 86px)) rotate(8deg); transform-origin: bottom center; z-index: 1; border-radius: 36px; overflow: hidden; box-shadow: 0 30px 54px -20px rgba(0,0,0,.58), 0 10px 22px -10px rgba(0,0,0,.4);">
-          <img src="assets/screens/hero-phone-3.png" alt="Health report exported as a clean PDF" style="width: 100%; display: block;">
+          <img loading="lazy" src="assets/screens/hero-phone-3.png" alt="Health report exported as a clean PDF" style="width: 100%; display: block;">
         </div>
 
         <!-- center phone (Home) -->
         <div style="position: absolute; bottom: 0; left: 50%; width: 282px; transform: translateX(-50%); z-index: 3; border-radius: 42px; overflow: hidden; box-shadow: 0 42px 74px -22px rgba(0,0,0,.6), 0 14px 28px -12px rgba(0,0,0,.45);">
           <sc-if value="{{ heroLocalized }}" hint-placeholder-val="{{ false }}">
-            <img src="{{ img.hero1 }}" alt="Chronic illness with confidence — your home screen" style="width: 100%; display: block;">
+            <img loading="lazy" src="{{ img.hero1 }}" alt="Chronic illness with confidence — your home screen" style="width: 100%; display: block;">
           </sc-if>
           <sc-if value="{{ heroDefault }}" hint-placeholder-val="{{ true }}">
-            <img src="assets/screens/hero-phone-1.png" alt="Chronic illness with confidence — your home screen" style="width: 100%; display: block;">
+            <img loading="lazy" src="assets/screens/hero-phone-1.png" alt="Chronic illness with confidence — your home screen" style="width: 100%; display: block;">
           </sc-if>
         </div>
       </div>
@@ -397,26 +398,26 @@ device and does not provide medical advice, diagnosis or treatment.</p>
         <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -44%); width: 620px; height: 620px; border-radius: 50%; background: radial-gradient(circle, rgba(140,255,82,.26) 0%, rgba(140,255,82,0) 66%); pointer-events: none;"></div>
         <div style="position: absolute; bottom: 22px; left: 50%; width: 232px; transform: translateX(calc(-50% - 108px)) rotate(-8deg); transform-origin: bottom center; z-index: 1; filter: drop-shadow(0 30px 48px rgba(0,0,0,.52));">
           <sc-if value="{{ dScreensLocalized }}" hint-placeholder-val="{{ false }}">
-            <img src="{{ img.dprofile }}" alt="Your verified directory profile" style="width: 100%; display: block;">
+            <img loading="lazy" src="{{ img.dprofile }}" alt="Your verified directory profile" style="width: 100%; display: block;">
           </sc-if>
           <sc-if value="{{ dScreensDefault }}" hint-placeholder-val="{{ true }}">
-            <img src="assets/screens/d-profile.png" alt="Your verified directory profile" style="width: 100%; display: block;">
+            <img loading="lazy" src="assets/screens/d-profile.png" alt="Your verified directory profile" style="width: 100%; display: block;">
           </sc-if>
         </div>
         <div style="position: absolute; bottom: 22px; left: 50%; width: 232px; transform: translateX(calc(-50% + 88px)) rotate(8deg); transform-origin: bottom center; z-index: 1; filter: drop-shadow(0 30px 48px rgba(0,0,0,.52));">
           <sc-if value="{{ dScreensLocalized }}" hint-placeholder-val="{{ false }}">
-            <img src="{{ img.dhistory }}" alt="Consultation recaps" style="width: 100%; display: block;">
+            <img loading="lazy" src="{{ img.dhistory }}" alt="Consultation recaps" style="width: 100%; display: block;">
           </sc-if>
           <sc-if value="{{ dScreensDefault }}" hint-placeholder-val="{{ true }}">
-            <img src="assets/screens/d-history.png" alt="Consultation recaps" style="width: 100%; display: block;">
+            <img loading="lazy" src="assets/screens/d-history.png" alt="Consultation recaps" style="width: 100%; display: block;">
           </sc-if>
         </div>
         <div style="position: absolute; bottom: 0; left: 50%; width: 284px; transform: translateX(-50%); z-index: 3; filter: drop-shadow(0 42px 62px rgba(0,0,0,.55));">
           <sc-if value="{{ dScreensLocalized }}" hint-placeholder-val="{{ false }}">
-            <img src="{{ img.ddash }}" alt="Flare Radar — each patient's recent entries at a glance" style="width: 100%; display: block;">
+            <img loading="lazy" src="{{ img.ddash }}" alt="Flare Radar — each patient's recent entries at a glance" style="width: 100%; display: block;">
           </sc-if>
           <sc-if value="{{ dScreensDefault }}" hint-placeholder-val="{{ true }}">
-            <img src="assets/screens/d-dash.png" alt="Flare Radar — each patient's recent entries at a glance" style="width: 100%; display: block;">
+            <img loading="lazy" src="assets/screens/d-dash.png" alt="Flare Radar — each patient's recent entries at a glance" style="width: 100%; display: block;">
           </sc-if>
         </div>
       </div>
@@ -481,10 +482,10 @@ device and does not provide medical advice, diagnosis or treatment.</p>
 
         <div style="display: flex; flex-direction: column; align-items: center; gap: 20px; width: 100%; max-width: 244px;">
           <sc-if value="{{ communityLocalized }}" hint-placeholder-val="{{ false }}">
-            <img src="{{ img.community }}" alt="Community" style="width: 100%; max-width: 224px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.45));">
+            <img loading="lazy" src="{{ img.community }}" alt="Community" style="width: 100%; max-width: 224px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.45));">
           </sc-if>
           <sc-if value="{{ communityDefault }}" hint-placeholder-val="{{ true }}">
-            <img src="assets/screens/p-community.png" alt="Community" style="width: 100%; max-width: 224px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.45));">
+            <img loading="lazy" src="assets/screens/p-community.png" alt="Community" style="width: 100%; max-width: 224px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.45));">
           </sc-if>
           <div style="display: flex; flex-direction: column; align-items: center; gap: 7px; text-align: center;">
             <div style="font-size: 24px; font-weight: 700; color: #ffffff">{{ t.f1t }}</div>
@@ -494,10 +495,10 @@ device and does not provide medical advice, diagnosis or treatment.</p>
 
         <div style="display: flex; flex-direction: column; align-items: center; gap: 20px; width: 100%; max-width: 244px;">
           <sc-if value="{{ reportLocalized }}" hint-placeholder-val="{{ false }}">
-            <img src="{{ img.report }}" alt="Health analytics" style="width: 100%; max-width: 224px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.45));">
+            <img loading="lazy" src="{{ img.report }}" alt="Health analytics" style="width: 100%; max-width: 224px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.45));">
           </sc-if>
           <sc-if value="{{ reportDefault }}" hint-placeholder-val="{{ true }}">
-            <img src="assets/screens/p-report.png" alt="Health analytics" style="width: 100%; max-width: 224px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.45));">
+            <img loading="lazy" src="assets/screens/p-report.png" alt="Health analytics" style="width: 100%; max-width: 224px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.45));">
           </sc-if>
           <div style="display: flex; flex-direction: column; align-items: center; gap: 7px; text-align: center;">
             <div style="font-size: 24px; font-weight: 700; color: #ffffff">{{ t.f2t }}</div>
@@ -507,10 +508,10 @@ device and does not provide medical advice, diagnosis or treatment.</p>
 
         <div style="display: flex; flex-direction: column; align-items: center; gap: 20px; width: 100%; max-width: 244px;">
           <sc-if value="{{ medsLocalized }}" hint-placeholder-val="{{ false }}">
-            <img src="{{ img.meds }}" alt="Medication" style="width: 100%; max-width: 224px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.45));">
+            <img loading="lazy" src="{{ img.meds }}" alt="Medication" style="width: 100%; max-width: 224px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.45));">
           </sc-if>
           <sc-if value="{{ medsDefault }}" hint-placeholder-val="{{ true }}">
-            <img src="assets/screens/p-meds.png" alt="Medication" style="width: 100%; max-width: 224px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.45));">
+            <img loading="lazy" src="assets/screens/p-meds.png" alt="Medication" style="width: 100%; max-width: 224px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.45));">
           </sc-if>
           <div style="display: flex; flex-direction: column; align-items: center; gap: 7px; text-align: center;">
             <div style="font-size: 24px; font-weight: 700; color: #ffffff">{{ t.f4t }}</div>
@@ -534,7 +535,7 @@ device and does not provide medical advice, diagnosis or treatment.</p>
         <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 420px; height: 420px; border-radius: 50%; background: radial-gradient(circle, rgba(140,255,82,.2) 0%, rgba(140,255,82,0) 66%); pointer-events: none;"></div>
         <div style="position: relative; width: 252px; background: linear-gradient(180deg, #2b3a30, #17231b); border-radius: 44px; padding: 11px; box-shadow: 0 34px 60px -22px rgba(0,0,0,.55), 0 12px 24px -10px rgba(0,0,0,.4), inset 0 1px 1px rgba(255,255,255,.18);">
           <div style="border-radius: 33px; overflow: hidden; background: #0e1712;">
-            <img src="{{ img.home }}" alt="Chronic Friends home screen" style="width: 100%; display: block;">
+            <img loading="lazy" src="{{ img.home }}" alt="Chronic Friends home screen" style="width: 100%; display: block;">
           </div>
         </div>
       </div>
@@ -856,10 +857,10 @@ device and does not provide medical advice, diagnosis or treatment.</p>
       <div style="position: relative; display: flex; justify-content: center; align-items: center;">
         <div aria-hidden="true" style="position: absolute; width: 320px; height: 320px; border-radius: 50%; background: radial-gradient(circle, rgba(86,184,63,.18) 0%, rgba(86,184,63,0) 70%); pointer-events: none;"></div>
         <sc-if value="{{ dScreensLocalized }}" hint-placeholder-val="{{ false }}">
-          <img src="{{ img.ddash }}" alt="Flare Radar — invite a patient to an online visit" style="position: relative; width: 100%; max-width: 278px; height: auto; display: block; filter: drop-shadow(0 30px 50px rgba(20,50,20,.26));">
+          <img loading="lazy" src="{{ img.ddash }}" alt="Flare Radar — invite a patient to an online visit" style="position: relative; width: 100%; max-width: 278px; height: auto; display: block; filter: drop-shadow(0 30px 50px rgba(20,50,20,.26));">
         </sc-if>
         <sc-if value="{{ dScreensDefault }}" hint-placeholder-val="{{ true }}">
-          <img src="assets/screens/d-dash.png" alt="Flare Radar — invite a patient to an online visit" style="position: relative; width: 100%; max-width: 278px; height: auto; display: block; filter: drop-shadow(0 30px 50px rgba(20,50,20,.26));">
+          <img loading="lazy" src="assets/screens/d-dash.png" alt="Flare Radar — invite a patient to an online visit" style="position: relative; width: 100%; max-width: 278px; height: auto; display: block; filter: drop-shadow(0 30px 50px rgba(20,50,20,.26));">
         </sc-if>
       </div>
 
@@ -879,10 +880,10 @@ device and does not provide medical advice, diagnosis or treatment.</p>
 
         <div style="display: flex; flex-direction: column; align-items: center; gap: 20px; width: 100%; max-width: 244px;">
           <sc-if value="{{ dScreensLocalized }}" hint-placeholder-val="{{ false }}">
-            <img src="{{ img.ddash }}" alt="Flare Radar" style="width: 100%; max-width: 222px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.5));">
+            <img loading="lazy" src="{{ img.ddash }}" alt="Flare Radar" style="width: 100%; max-width: 222px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.5));">
           </sc-if>
           <sc-if value="{{ dScreensDefault }}" hint-placeholder-val="{{ true }}">
-            <img src="assets/screens/d-dash.png" alt="Flare Radar" style="width: 100%; max-width: 222px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.5));">
+            <img loading="lazy" src="assets/screens/d-dash.png" alt="Flare Radar" style="width: 100%; max-width: 222px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.5));">
           </sc-if>
           <div style="display: flex; flex-direction: column; align-items: center; gap: 7px; text-align: center;">
             <div style="font-size: 22px; font-weight: 700; color: #ffffff">{{ dt.cw1t }}</div>
@@ -892,10 +893,10 @@ device and does not provide medical advice, diagnosis or treatment.</p>
 
         <div style="display: flex; flex-direction: column; align-items: center; gap: 20px; width: 100%; max-width: 244px;">
           <sc-if value="{{ dScreensLocalized }}" hint-placeholder-val="{{ false }}">
-            <img src="{{ img.dprofile }}" alt="Your directory profile" style="width: 100%; max-width: 222px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.5));">
+            <img loading="lazy" src="{{ img.dprofile }}" alt="Your directory profile" style="width: 100%; max-width: 222px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.5));">
           </sc-if>
           <sc-if value="{{ dScreensDefault }}" hint-placeholder-val="{{ true }}">
-            <img src="assets/screens/d-profile.png" alt="Your directory profile" style="width: 100%; max-width: 222px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.5));">
+            <img loading="lazy" src="assets/screens/d-profile.png" alt="Your directory profile" style="width: 100%; max-width: 222px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.5));">
           </sc-if>
           <div style="display: flex; flex-direction: column; align-items: center; gap: 7px; text-align: center;">
             <div style="font-size: 22px; font-weight: 700; color: #ffffff">{{ dt.cw2t }}</div>
@@ -905,10 +906,10 @@ device and does not provide medical advice, diagnosis or treatment.</p>
 
         <div style="display: flex; flex-direction: column; align-items: center; gap: 20px; width: 100%; max-width: 244px;">
           <sc-if value="{{ dScreensLocalized }}" hint-placeholder-val="{{ false }}">
-            <img src="{{ img.dschedule3 }}" alt="Set your availability" style="width: 100%; max-width: 222px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.5));">
+            <img loading="lazy" src="{{ img.dschedule3 }}" alt="Set your availability" style="width: 100%; max-width: 222px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.5));">
           </sc-if>
           <sc-if value="{{ dScreensDefault }}" hint-placeholder-val="{{ true }}">
-            <img src="assets/screens/d-schedule3.png" alt="Set your availability" style="width: 100%; max-width: 222px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.5));">
+            <img loading="lazy" src="assets/screens/d-schedule3.png" alt="Set your availability" style="width: 100%; max-width: 222px; height: auto; display: block; filter: drop-shadow(0 30px 45px rgba(0,0,0,.5));">
           </sc-if>
           <div style="display: flex; flex-direction: column; align-items: center; gap: 7px; text-align: center;">
             <div style="font-size: 22px; font-weight: 700; color: #ffffff">{{ dt.cw3t }}</div>
