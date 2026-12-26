@@ -1,0 +1,16 @@
+.ot+h2{margin-top:48px}
+:lang(ja) :is(h1,h2,h3){word-break:auto-phrase}
+.otl span{font-weight:400;color:var(--soft);margin-inline-start:5px}
+.b.pdf small{font-size:13px;margin-top:3px;opacity:.92}
+.antes{margin:0;padding-inline-start:22px}.antes li{margin-bottom:9px;padding-inline-start:4px}.antes li::marker{color:var(--green)}
+.urg{margin:30px 0 0;font-size:20px;line-height:1.35;color:var(--deep)}
+.hoja .papel.quieta{position:static}
+.lista{width:100%;border-collapse:collapse;margin-top:22px}
+.lista th,.lista td{text-align:start;vertical-align:top;padding:10px 0;border-top:1px solid var(--line)}
+.lista th{width:34%;padding-inline-end:22px;font-weight:600;line-height:1.4}
+.lista th a{display:inline-block;padding-block:5px}
+.lista td a{display:inline-block;padding:5px 0;margin-inline-end:15px;font-size:15.5px}
+.lista tr.sep th{width:auto;padding-top:30px;border-top:0;font-size:20px;color:var(--deep)}
+.elige{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:22px 0 0;font-weight:600}
+.elige select{font:inherit;font-weight:400;min-height:48px;padding:8px 14px;border:1px solid #8aa384;border-radius:12px;background:#fff;color:var(--ink)}
+@media(max-width:700px){.lista,.lista tbody,.lista tr,.lista th,.lista td{display:block;width:100%}.lista td{border-top:0;padding-top:0}.lista th{padding-bottom:0}}
