@@ -98,9 +98,9 @@ window.CF_TERMS_T = {
         { "p": "What a free account has is limits, not locks: you can look back over the last 14 days of your history, download the doctor report for periods of up to 14 days, and use Food Scan five times a month and the meditation and entertainment sessions once a day. A paid Premium plan removes those limits: your full history, reports covering longer periods, and unlimited use." },
         { "p": "Premium is offered through the following plans:" },
         { "plans": [
-          { "n": "Monthly", "v": "$19.99", "u": " / month" },
-          { "n": "Semi-annual", "v": "$87.99", "u": " / 6 months" },
-          { "n": "Annual", "v": "$167.99", "u": " / year" },
+          { "n": "Monthly", "v": "$9.99", "u": " / month" },
+          { "n": "Semi-annual", "v": "$43.99", "u": " / 6 months" },
+          { "n": "Annual", "v": "$83.99", "u": " / year" },
           { "n": "Lifetime", "v": "$599.99", "u": " one-time" }
         ]},
         { "p": "The recurring plans (monthly, semi-annual, and annual) include a 30-day free trial for new subscribers." },
@@ -225,9 +225,9 @@ window.CF_TERMS_T = {
         { "p": "Lo que tiene una cuenta gratuita son límites, no bloqueos: puedes mirar atrás los últimos 14 días de tu historial, descargar el informe médico para periodos de hasta 14 días y usar Food Scan cinco veces al mes y las sesiones de meditación y entretenimiento una vez al día. Un plan Premium de pago elimina esos límites: todo tu historial, informes de periodos más largos y uso ilimitado." },
         { "p": "Premium se ofrece a través de los siguientes planes:" },
         { "plans": [
-          { "n": "Mensual", "v": "$19.99", "u": " / mes" },
-          { "n": "Semestral", "v": "$87.99", "u": " / 6 meses" },
-          { "n": "Anual", "v": "$167.99", "u": " / año" },
+          { "n": "Mensual", "v": "$9.99", "u": " / mes" },
+          { "n": "Semestral", "v": "$43.99", "u": " / 6 meses" },
+          { "n": "Anual", "v": "$83.99", "u": " / año" },
           { "n": "Vitalicio", "v": "$599.99", "u": " pago único" }
         ]},
         { "p": "Los planes recurrentes (mensual, semestral y anual) incluyen una prueba gratuita de 30 días para nuevos suscriptores." },
@@ -352,9 +352,9 @@ window.CF_TERMS_T = {
         { "p": "El que té un compte gratuït són límits, no bloquejos: pots mirar enrere els últims 14 dies del teu historial, descarregar l'informe mèdic per a períodes de fins a 14 dies i fer servir Food Scan cinc vegades al mes i les sessions de meditació i entreteniment una vegada al dia. Un pla Premium de pagament elimina aquests límits: tot el teu historial, informes de períodes més llargs i ús illimitat." },
         { "p": "Premium s'ofereix a través dels plans següents:" },
         { "plans": [
-          { "n": "Mensual", "v": "$19.99", "u": " / mes" },
-          { "n": "Semestral", "v": "$87.99", "u": " / 6 mesos" },
-          { "n": "Anual", "v": "$167.99", "u": " / any" },
+          { "n": "Mensual", "v": "$9.99", "u": " / mes" },
+          { "n": "Semestral", "v": "$43.99", "u": " / 6 mesos" },
+          { "n": "Anual", "v": "$83.99", "u": " / any" },
           { "n": "Vitalici", "v": "$599.99", "u": " pagament únic" }
         ]},
         { "p": "Els plans recurrents (mensual, semestral i anual) inclouen una prova gratuïta de 30 dies per a nous subscriptors." },
@@ -479,9 +479,9 @@ window.CF_TERMS_T = {
         { "p": "Ce qu'a un compte gratuit, ce sont des limites, pas des verrous : vous pouvez revenir sur les 14 derniers jours de votre historique, télécharger le rapport médical pour des périodes allant jusqu'à 14 jours, et utiliser Food Scan cinq fois par mois et les séances de méditation et de divertissement une fois par jour. Un forfait Premium payant lève ces limites : tout votre historique, des rapports couvrant des périodes plus longues et un usage illimité." },
         { "p": "Premium est proposé selon les formules suivantes :" },
         { "plans": [
-          { "n": "Mensuel", "v": "$19.99", "u": " / mois" },
-          { "n": "Semestriel", "v": "$87.99", "u": " / 6 mois" },
-          { "n": "Annuel", "v": "$167.99", "u": " / an" },
+          { "n": "Mensuel", "v": "$9.99", "u": " / mois" },
+          { "n": "Semestriel", "v": "$43.99", "u": " / 6 mois" },
+          { "n": "Annuel", "v": "$83.99", "u": " / an" },
           { "n": "À vie", "v": "$599.99", "u": " paiement unique" }
         ]},
         { "p": "Les formules récurrentes (mensuelle, semestrielle et annuelle) incluent un essai gratuit de 30 jours pour les nouveaux abonnés." },
@@ -606,9 +606,9 @@ window.CF_TERMS_T = {
         { "p": "Was ein kostenloses Konto hat, sind Limits, keine Sperren: Sie können auf die letzten 14 Tage Ihres Verlaufs zurückblicken, den Arztbericht für Zeiträume von bis zu 14 Tagen herunterladen und Food Scan fünfmal im Monat sowie die Meditations- und Unterhaltungssitzungen einmal am Tag nutzen. Ein bezahlter Premium-Plan hebt diese Limits auf: Ihr vollständiger Verlauf, Berichte über längere Zeiträume und unbegrenzte Nutzung." },
         { "p": "Premium wird über die folgenden Pläne angeboten:" },
         { "plans": [
-          { "n": "Monatlich", "v": "$19.99", "u": " / Monat" },
-          { "n": "Halbjährlich", "v": "$87.99", "u": " / 6 Monate" },
-          { "n": "Jährlich", "v": "$167.99", "u": " / Jahr" },
+          { "n": "Monatlich", "v": "$9.99", "u": " / Monat" },
+          { "n": "Halbjährlich", "v": "$43.99", "u": " / 6 Monate" },
+          { "n": "Jährlich", "v": "$83.99", "u": " / Jahr" },
           { "n": "Lebenslang", "v": "$599.99", "u": " einmalig" }
         ]},
         { "p": "Die wiederkehrenden Pläne (monatlich, halbjährlich und jährlich) enthalten eine 30-tägige kostenlose Testphase für neue Abonnent:innen." },
@@ -733,9 +733,9 @@ window.CF_TERMS_T = {
         { "p": "Quello che ha un account gratuito sono limiti, non blocchi: puoi guardare indietro agli ultimi 14 giorni della tua cronologia, scaricare il referto per il medico per periodi fino a 14 giorni e usare Food Scan cinque volte al mese e le sessioni di meditazione e intrattenimento una volta al giorno. Un piano Premium a pagamento rimuove quei limiti: tutta la tua cronologia, referti su periodi più lunghi e uso illimitato." },
         { "p": "Premium è offerto attraverso i seguenti piani:" },
         { "plans": [
-          { "n": "Mensile", "v": "$19.99", "u": " / mese" },
-          { "n": "Semestrale", "v": "$87.99", "u": " / 6 mesi" },
-          { "n": "Annuale", "v": "$167.99", "u": " / anno" },
+          { "n": "Mensile", "v": "$9.99", "u": " / mese" },
+          { "n": "Semestrale", "v": "$43.99", "u": " / 6 mesi" },
+          { "n": "Annuale", "v": "$83.99", "u": " / anno" },
           { "n": "A vita", "v": "$599.99", "u": " pagamento unico" }
         ]},
         { "p": "I piani ricorrenti (mensile, semestrale e annuale) includono una prova gratuita di 30 giorni per i nuovi abbonati." },
@@ -860,9 +860,9 @@ window.CF_TERMS_T = {
         { "p": "O que uma conta gratuita tem são limites, não bloqueios: pode olhar para os últimos 14 dias do seu histórico, descarregar o relatório médico para períodos de até 14 dias e usar o Food Scan cinco vezes por mês e as sessões de meditação e entretenimento uma vez por dia. Um plano Premium pago remove esses limites: todo o seu histórico, relatórios de períodos mais longos e uso ilimitado." },
         { "p": "O Premium é oferecido através dos seguintes planos:" },
         { "plans": [
-          { "n": "Mensal", "v": "$19.99", "u": " / mês" },
-          { "n": "Semestral", "v": "$87.99", "u": " / 6 meses" },
-          { "n": "Anual", "v": "$167.99", "u": " / ano" },
+          { "n": "Mensal", "v": "$9.99", "u": " / mês" },
+          { "n": "Semestral", "v": "$43.99", "u": " / 6 meses" },
+          { "n": "Anual", "v": "$83.99", "u": " / ano" },
           { "n": "Vitalício", "v": "$599.99", "u": " pagamento único" }
         ]},
         { "p": "Os planos recorrentes (mensal, semestral e anual) incluem um período de teste gratuito de 30 dias para novos subscritores." },
@@ -987,9 +987,9 @@ window.CF_TERMS_T = {
         { "p": "У бесплатного аккаунта есть ограничения, а не блокировки: вы можете просматривать последние 14 дней своей истории, скачивать отчёт для врача за периоды до 14 дней и использовать Food Scan пять раз в месяц, а сеансы медитации и развлечений — один раз в день. Платный план Premium снимает эти ограничения: вся ваша история, отчёты за более длительные периоды и неограниченное использование." },
         { "p": "Premium предлагается по следующим планам:" },
         { "plans": [
-          { "n": "Месячный", "v": "$19.99", "u": " / месяц" },
-          { "n": "Полугодовой", "v": "$87.99", "u": " / 6 месяцев" },
-          { "n": "Годовой", "v": "$167.99", "u": " / год" },
+          { "n": "Месячный", "v": "$9.99", "u": " / месяц" },
+          { "n": "Полугодовой", "v": "$43.99", "u": " / 6 месяцев" },
+          { "n": "Годовой", "v": "$83.99", "u": " / год" },
           { "n": "Пожизненный", "v": "$599.99", "u": " разовый платёж" }
         ]},
         { "p": "Повторяющиеся планы (месячный, полугодовой и годовой) включают 30-дневный бесплатный пробный период для новых подписчиков." },
@@ -1114,9 +1114,9 @@ window.CF_TERMS_T = {
         { "p": "ما لدى الحساب المجاني هو حدود، لا أقفال: يمكنك النظر في آخر 14 يومًا من سجلّك، وتنزيل تقرير الطبيب لفترات تصل إلى 14 يومًا، واستخدام Food Scan خمس مرات في الشهر، وجلسات التأمّل والترفيه مرة واحدة في اليوم. وخطة Premium المدفوعة تُزيل هذه الحدود: سجلّك الكامل، وتقارير تغطّي فترات أطول، واستخدام غير محدود." },
         { "p": "يُقدَّم Premium من خلال الخطط التالية:" },
         { "plans": [
-          { "n": "شهري", "v": "$19.99", "u": " / شهر" },
-          { "n": "نصف سنوي", "v": "$87.99", "u": " / 6 أشهر" },
-          { "n": "سنوي", "v": "$167.99", "u": " / سنة" },
+          { "n": "شهري", "v": "$9.99", "u": " / شهر" },
+          { "n": "نصف سنوي", "v": "$43.99", "u": " / 6 أشهر" },
+          { "n": "سنوي", "v": "$83.99", "u": " / سنة" },
           { "n": "مدى الحياة", "v": "$599.99", "u": " دفعة واحدة" }
         ]},
         { "p": "تشمل الخطط المتكرّرة (الشهرية ونصف السنوية والسنوية) تجربة مجانية مدّتها 30 يومًا للمشتركين الجدد." },
@@ -1241,9 +1241,9 @@ window.CF_TERMS_T = {
         { "p": "नि:शुल्क खाते में सीमाएँ हैं, ताले नहीं: आप अपने इतिहास के पिछले 14 दिन देख सकते हैं, 14 दिनों तक की अवधि के लिए डॉक्टर रिपोर्ट डाउनलोड कर सकते हैं, और Food Scan महीने में पाँच बार तथा ध्यान व मनोरंजन सत्र दिन में एक बार उपयोग कर सकते हैं। सशुल्क Premium योजना उन सीमाओं को हटाती है: आपका पूरा इतिहास, लंबी अवधियों की रिपोर्ट, और असीमित उपयोग।" },
         { "p": "Premium निम्नलिखित योजनाओं के माध्यम से उपलब्ध है:" },
         { "plans": [
-          { "n": "मासिक", "v": "$19.99", "u": " / माह" },
-          { "n": "अर्धवार्षिक", "v": "$87.99", "u": " / 6 माह" },
-          { "n": "वार्षिक", "v": "$167.99", "u": " / वर्ष" },
+          { "n": "मासिक", "v": "$9.99", "u": " / माह" },
+          { "n": "अर्धवार्षिक", "v": "$43.99", "u": " / 6 माह" },
+          { "n": "वार्षिक", "v": "$83.99", "u": " / वर्ष" },
           { "n": "आजीवन", "v": "$599.99", "u": " एकमुश्त" }
         ]},
         { "p": "आवर्ती योजनाओं (मासिक, अर्धवार्षिक और वार्षिक) में नए ग्राहकों के लिए 30 दिन का नि:शुल्क परीक्षण शामिल है।" },
@@ -1368,9 +1368,9 @@ window.CF_TERMS_T = {
         { "p": "Yang dimiliki akun gratis adalah batasan, bukan kunci: Anda dapat menengok 14 hari terakhir riwayat Anda, mengunduh laporan dokter untuk periode hingga 14 hari, dan menggunakan Food Scan lima kali sebulan serta sesi meditasi dan hiburan sekali sehari. Paket Premium berbayar menghapus batasan itu: riwayat lengkap Anda, laporan yang mencakup periode lebih panjang, dan penggunaan tanpa batas." },
         { "p": "Premium ditawarkan melalui paket berikut:" },
         { "plans": [
-          { "n": "Bulanan", "v": "$19.99", "u": " / bulan" },
-          { "n": "Enam bulan", "v": "$87.99", "u": " / 6 bulan" },
-          { "n": "Tahunan", "v": "$167.99", "u": " / tahun" },
+          { "n": "Bulanan", "v": "$9.99", "u": " / bulan" },
+          { "n": "Enam bulan", "v": "$43.99", "u": " / 6 bulan" },
+          { "n": "Tahunan", "v": "$83.99", "u": " / tahun" },
           { "n": "Seumur hidup", "v": "$599.99", "u": " sekali bayar" }
         ]},
         { "p": "Paket berulang (bulanan, enam bulan, dan tahunan) mencakup masa percobaan gratis 30 hari untuk pelanggan baru." },
@@ -1495,9 +1495,9 @@ window.CF_TERMS_T = {
         { "p": "無料アカウントにあるのはロックではなく上限です。履歴は直近14日間まで振り返れ、医師向けレポートは最長14日間の期間でダウンロードでき、Food Scan は月5回、瞑想およびエンターテインメントのセッションは1日1回使えます。有料の Premium プランはこれらの上限を外します。全履歴、より長い期間のレポート、無制限の利用です。" },
         { "p": "Premium は次のプランで提供されます。" },
         { "plans": [
-          { "n": "月額", "v": "$19.99", "u": " / 月" },
-          { "n": "半年", "v": "$87.99", "u": " / 6か月" },
-          { "n": "年額", "v": "$167.99", "u": " / 年" },
+          { "n": "月額", "v": "$9.99", "u": " / 月" },
+          { "n": "半年", "v": "$43.99", "u": " / 6か月" },
+          { "n": "年額", "v": "$83.99", "u": " / 年" },
           { "n": "買い切り", "v": "$599.99", "u": " 一括" }
         ]},
         { "p": "継続プラン（月額・半年・年額）には、新規契約者向けに30日間の無料トライアルが含まれます。" },
@@ -1622,9 +1622,9 @@ window.CF_TERMS_T = {
         { "p": "무료 계정에 있는 것은 잠금이 아니라 한도입니다. 기록은 최근 14일까지 돌아볼 수 있고, 의사용 보고서는 최대 14일 기간으로 내려받을 수 있으며, Food Scan은 한 달에 다섯 번, 명상과 엔터테인먼트 세션은 하루 한 번 쓸 수 있습니다. 유료 Premium 요금제는 이 한도를 없앱니다. 전체 기록, 더 긴 기간의 보고서, 무제한 이용입니다." },
         { "p": "Premium은 다음 요금제로 제공됩니다." },
         { "plans": [
-          { "n": "월간", "v": "$19.99", "u": " / 월" },
-          { "n": "6개월", "v": "$87.99", "u": " / 6개월" },
-          { "n": "연간", "v": "$167.99", "u": " / 년" },
+          { "n": "월간", "v": "$9.99", "u": " / 월" },
+          { "n": "6개월", "v": "$43.99", "u": " / 6개월" },
+          { "n": "연간", "v": "$83.99", "u": " / 년" },
           { "n": "평생", "v": "$599.99", "u": " 일회성" }
         ]},
         { "p": "정기 요금제(월간, 6개월, 연간)에는 신규 구독자를 위한 30일 무료 체험이 포함됩니다." },
@@ -1749,9 +1749,9 @@ window.CF_TERMS_T = {
         { "p": "Ücretsiz hesapta olan şey kilit değil sınırdır: geçmişinizin son 14 gününe bakabilir, doktor raporunu 14 güne kadar dönemler için indirebilir, Food Scan'i ayda beş kez ve meditasyon ile eğlence oturumlarını günde bir kez kullanabilirsiniz. Ücretli bir Premium plan bu sınırları kaldırır: tüm geçmişiniz, daha uzun dönemleri kapsayan raporlar ve sınırsız kullanım." },
         { "p": "Premium şu planlarla sunulur:" },
         { "plans": [
-          { "n": "Aylık", "v": "$19.99", "u": " / ay" },
-          { "n": "Altı aylık", "v": "$87.99", "u": " / 6 ay" },
-          { "n": "Yıllık", "v": "$167.99", "u": " / yıl" },
+          { "n": "Aylık", "v": "$9.99", "u": " / ay" },
+          { "n": "Altı aylık", "v": "$43.99", "u": " / 6 ay" },
+          { "n": "Yıllık", "v": "$83.99", "u": " / yıl" },
           { "n": "Ömür boyu", "v": "$599.99", "u": " tek seferlik" }
         ]},
         { "p": "Yinelenen planlar (aylık, altı aylık ve yıllık) yeni aboneler için 30 günlük ücretsiz deneme içerir." },
@@ -1876,9 +1876,9 @@ window.CF_TERMS_T = {
         { "p": "Điều tài khoản miễn phí có là giới hạn, không phải khóa: bạn có thể xem lại 14 ngày gần nhất trong lịch sử, tải báo cáo cho bác sĩ với các khoảng thời gian đến 14 ngày, và dùng Food Scan năm lần mỗi tháng cùng các buổi thiền và giải trí một lần mỗi ngày. Gói Premium có phí sẽ bỏ những giới hạn đó: toàn bộ lịch sử của bạn, báo cáo cho các khoảng thời gian dài hơn, và sử dụng không giới hạn." },
         { "p": "Premium được cung cấp qua các gói sau:" },
         { "plans": [
-          { "n": "Hằng tháng", "v": "$19.99", "u": " / tháng" },
-          { "n": "Nửa năm", "v": "$87.99", "u": " / 6 tháng" },
-          { "n": "Hằng năm", "v": "$167.99", "u": " / năm" },
+          { "n": "Hằng tháng", "v": "$9.99", "u": " / tháng" },
+          { "n": "Nửa năm", "v": "$43.99", "u": " / 6 tháng" },
+          { "n": "Hằng năm", "v": "$83.99", "u": " / năm" },
           { "n": "Trọn đời", "v": "$599.99", "u": " một lần" }
         ]},
         { "p": "Các gói định kỳ (hằng tháng, nửa năm và hằng năm) có 30 ngày dùng thử miễn phí cho người đăng ký mới." },
@@ -2003,9 +2003,9 @@ window.CF_TERMS_T = {
         { "p": "免费账号面对的是上限，而不是锁：你可以回看最近 14 天的历史，下载最长 14 天期间的医生报告，每月使用 Food Scan 五次，每天使用冥想与娱乐单元一次。付费的 Premium 方案取消这些上限：完整历史、覆盖更长期间的报告，以及不受限制的使用。" },
         { "p": "Premium 通过以下方案提供：" },
         { "plans": [
-          { "n": "月付", "v": "$19.99", "u": " / 月" },
-          { "n": "半年", "v": "$87.99", "u": " / 6 个月" },
-          { "n": "年付", "v": "$167.99", "u": " / 年" },
+          { "n": "月付", "v": "$9.99", "u": " / 月" },
+          { "n": "半年", "v": "$43.99", "u": " / 6 个月" },
+          { "n": "年付", "v": "$83.99", "u": " / 年" },
           { "n": "终身", "v": "$599.99", "u": " 一次性" }
         ]},
         { "p": "周期性方案（月付、半年和年付）为新订阅者提供 30 天免费试用。" },
