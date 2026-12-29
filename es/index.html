@@ -29,7 +29,7 @@
 <link rel="alternate" hreflang="ja" href="https://www.chronicfriends.org/ja/">
 <link rel="alternate" hreflang="ko" href="https://www.chronicfriends.org/ko/">
 <link rel="alternate" hreflang="x-default" href="https://www.chronicfriends.org/">
-<script>window.CF_HOMES=1</script>
+<script>window.CF_HOMES=1;window.CF_VIDEO={"es":"Vídeo: la app Chronic Friends en 4 minutos"}</script>
 <!-- cf-idiomas: fin -->
 <link rel="icon" type="image/png" sizes="256x256" href="/favicon-256.png?v=1">
 <link rel="apple-touch-icon" href="/favicon-256.png?v=1">
@@ -487,7 +487,7 @@
 
     <!-- ============ APP VIDEO (vertical, right below the feature cards) ============ -->
     <div style="display: flex; justify-content: center; margin-top: 44px;">
-      <video src="https://www.chronicfriends.org/video/chronic-friends-app-overview-en.mp4" poster="https://www.chronicfriends.org/video/chronic-friends-app-overview-en.jpg" controls="controls" playsinline="playsinline" preload="metadata" aria-label="Chronic Friends app overview (video)" style="display: block; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; border-radius: 26px; background: #21302a; box-shadow: 0 12px 30px -12px rgba(30,60,30,.22); object-fit: cover;"></video>
+      <video src="https://www.chronicfriends.org/video/chronic-friends-app-overview-es.mp4" poster="https://www.chronicfriends.org/video/chronic-friends-app-overview-es.jpg" controls="controls" playsinline="playsinline" preload="metadata" aria-label="Vídeo: la app Chronic Friends en 4 minutos" style="display: block; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; border-radius: 26px; background: #21302a; box-shadow: 0 12px 30px -12px rgba(30,60,30,.22); object-fit: cover;"></video>
     </div>
   </section>
 
@@ -3676,7 +3676,16 @@ class Component extends DCLogic {
   };
 
   // el idioma del documento lo miran los lectores de pantalla y los estilos de los titulares
-  docLang(l) { try { document.documentElement.lang = l || this.state.lang; } catch (e) {} }
+  docLang(l) { try { document.documentElement.lang = l || this.state.lang; } catch (e) {} this.videoLang(l); }
+  // el vídeo resumen, en el idioma en que se lee la página, si lo hay (window.CF_VIDEO lo pone portadas-idioma.py)
+  videoLang(l) {
+    try {
+      const t = window.CF_VIDEO || {}, q = l || this.state.lang, x = t[q] ? q : 'en', v = document.querySelector('video[src*="/chronic-friends-app-overview-"]');
+      if (!v || v.getAttribute('src').endsWith('-' + x + '.mp4')) return;
+      const u = v.getAttribute('src').replace(/-[a-z]+\.mp4$/, '-' + x);
+      v.setAttribute('poster', u + '.jpg'); v.setAttribute('aria-label', t[x] || 'Chronic Friends app overview (video)'); v.setAttribute('src', u + '.mp4');
+    } catch (e) {}
+  }
 
   componentDidMount() {
     this.docLang();
